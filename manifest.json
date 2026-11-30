@@ -1,0 +1,38 @@
+{
+  "name": "mail",
+  "publisher": "ster-software",
+  "displayName": "Mail",
+  "version": "0.1.0",
+  "description": "Je mail uit Apple Mail in Stellar, en tools waarmee agents mail zoeken, lezen en concepten klaarzetten.",
+  "repository": "Ster-Software/stellar-mail",
+  "icon": "icon.png",
+  "main": "main.mjs",
+  "mcp": "mcp.mjs",
+  "engines": {
+    "stellar": ">=2.0.0"
+  },
+  "when": {
+    "platforms": [
+      "darwin"
+    ]
+  },
+  "permissions": [
+    "processes"
+  ],
+  "activityBar": {
+    "title": "Mail"
+  },
+  "panels": [
+    {
+      "id": "mail",
+      "title": "Mail"
+    }
+  ],
+  "commands": [
+    {
+      "id": "mail.open",
+      "title": "%commandOpen%",
+      "icon": "Mail"
+    }
+  ]
+}
